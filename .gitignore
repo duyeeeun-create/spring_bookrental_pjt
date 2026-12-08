@@ -1,0 +1,36 @@
+# Compiled files
+target/
+bin/
+build/
+out/
+
+# Eclipse / STS
+.settings/
+.classpath
+.project
+.springBeans
+.sts4-cache/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Environment / secrets
+.env
+.env.*
