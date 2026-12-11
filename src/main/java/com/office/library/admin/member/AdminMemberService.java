@@ -57,4 +57,29 @@ public class AdminMemberService {
 			return ADMIN_ACCOUNT_ALREADY_EXIST;
 		}
 
+
+
+	public String loginConfirm(AdminMemberDto adminMemberDto) {
+		System.out.println(CLASS_NAME.concat("loginConfirm()"));
+		
+		AdminMemberDto selectedAdminMemberDto =
+				adminMemberDao.selectAdminByAMId(adminMemberDto.getA_m_id());
+		
+		if (selectedAdminMemberDto != null 
+				&& 
+			passwordEncoder.matches(adminMemberDto.getA_m_pw(), selectedAdminMemberDto.getA_m_pw())) {
+			
+			System.out.println(CLASS_NAME.concat("LOGIN SUCCESS"));
+			
+			return selectedAdminMemberDto.getA_m_id();
+				
+		} else {
+			System.out.println(CLASS_NAME.concat("LOGIN FAIL"));
+			
+			return null;
+		}
+		
+		
+	}
+
 }
