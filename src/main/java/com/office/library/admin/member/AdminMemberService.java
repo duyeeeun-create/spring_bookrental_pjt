@@ -89,9 +89,8 @@ public class AdminMemberService {
 	public List<AdminMemberDto> listupAdmin() {
 		System.out.println(CLASS_NAME.concat("listupAdmin()"));
 		
-	
-		
 		return adminMemberDao.selectAdmins();
+		
 	}
 
 

@@ -105,7 +105,7 @@ public class AdminMemberController {
 	public String listupAdmin(Model model) {
 		System.out.println(CLASS_NAME.concat("listupAdmin()"));
 		
-		String nextPage = "admin/memer/listup_admins";
+		String nextPage = "admin/member/listup_admins";
 		
 		List<AdminMemberDto> adminMemberDtos = adminMemberService.listupAdmin();
 		

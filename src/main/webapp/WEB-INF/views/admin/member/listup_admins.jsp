@@ -53,13 +53,13 @@
 								<td>
 									<c:choose>
 										<c:when test="${item.a_m_approval eq 0}">
-										<c:url value="/admin/member/setAdminApproval" val="approval_url">
+										<c:url value="/admin/member/setAdminApproval" var="approval_url">
 											<c:param name="a_m_no" value="${item.a_m_no}" />											
 										</c:url>
 											<a href="${approval_url}">승인처리</a>	
 										</c:when>
 										<c:when test="${item.a_m_approval eq 1}">
-											<a href="#none">승인완료</a>	
+											승인완료
 										</c:when>
 									</c:choose>
 								</td>

@@ -183,8 +183,8 @@ public class AdminMemberDao {
 				
 				@Override
 				public AdminMemberDto mapRow(ResultSet rs, int rowNum) throws SQLException {
-					AdminMemberDto dto = new AdminMemberDto();
 					
+					AdminMemberDto dto = new AdminMemberDto();
 					
 					dto.setA_m_no(rs.getInt("a_m_no"));
 					dto.setA_m_approval(rs.getInt("a_m_approval"));
@@ -206,7 +206,9 @@ public class AdminMemberDao {
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
-		return null;
+		
+		return adminMemberDtos;
+		
 	}
 
 	public int updateAdminApproval(int a_m_no) {
