@@ -224,7 +224,7 @@ public class AdminMemberDao {
 			e.printStackTrace();
 		}
 		
-		return 0;
+		return result;
 	}
 	
 }
