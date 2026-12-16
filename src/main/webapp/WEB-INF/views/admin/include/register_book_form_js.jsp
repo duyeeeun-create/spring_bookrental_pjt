@@ -32,7 +32,7 @@
 				form.b_call_number.focus();
 				
 			}else if (form.b_rental_able.value === '') {
-				alert('Input book author');
+				alert('Select rental able');
 				form.b_rental_able.focus();
 				
 			}else {
