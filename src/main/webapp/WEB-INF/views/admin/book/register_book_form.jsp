@@ -23,7 +23,7 @@
 	<section>
 		<div id="section_wrap">
 			<div class="word">
-				<h3>CREATE ACCOUNT HOME</h3>
+				<h3>REGISTER BOOK FORM</h3>
 			</div>
 			<div class="register_book_form">
 				<form action="<c:url value='/book/admin/registerBookConfirm' />" 

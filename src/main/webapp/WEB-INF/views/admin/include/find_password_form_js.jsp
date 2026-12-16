@@ -13,7 +13,7 @@
 			
 		} else if (form.a_m_name.value === '') {
 			alert('Input Admin NAME');
-			form.a_m_pw.focus();
+			form.a_m_name.focus();
 			
 		} else if (form.a_m_mail.value === '') {
 			alert('Input Admin MAIL');

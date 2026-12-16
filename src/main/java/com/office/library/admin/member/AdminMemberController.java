@@ -133,7 +133,7 @@ public class AdminMemberController {
 		return modelAndView;
 	}
 	
-	@GetMapping("setAdminApproval")
+	@GetMapping("/setAdminApproval")
 	public String setAdminApproval(@RequestParam("a_m_no") int a_m_no) {
 		System.out.println(CLASS_NAME.concat("setAdminApproval()"));
 		

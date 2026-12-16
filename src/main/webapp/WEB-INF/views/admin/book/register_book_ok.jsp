@@ -5,6 +5,7 @@
 		console.log('createAccountForm()');	
 		
 		let form = document.create_account_form;
+		
 		if(form.a_m_id.value === ''){
 			alert("INPUR ADMIN ID");
 			form.a_m_id.focus();
