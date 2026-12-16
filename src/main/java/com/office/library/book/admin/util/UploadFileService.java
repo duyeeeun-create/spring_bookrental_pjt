@@ -34,6 +34,7 @@ public class UploadFileService {
 		if (!saveFile.exists()) {
 			saveFile.mkdirs();			
 		}
+		
 		try {
 			file.transferTo(saveFile);  //물리적인 파일 생성
 			result = true;

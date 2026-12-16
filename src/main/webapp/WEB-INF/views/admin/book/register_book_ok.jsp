@@ -1,56 +1,34 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
-<script>
-	function createAccountForm() {
-		console.log('createAccountForm()');	
-		
-		let form = document.create_account_form;
-		
-		if(form.a_m_id.value === ''){
-			alert("INPUR ADMIN ID");
-			form.a_m_id.focus();
-			
-		}else if(form.a_m_pw.value === ''){
-			alert("INPUR ADMIN PW");
-			form.a_m_pw.focus();
-			
-		}else if (form.a_m_pw_again.value === ''){
-			alert("INPUR ADMIN PW AGAIN");
-			form.a_m_pw_again.focus();
-			
-		}else if (form.a_m_pw.value !== form.a_m_pw_again.value){
-			alert("Please cheack your PW again");
-			form.a_m_pw.value = '';
-			form.a_m_pw_again.value = '';
-			form.a_m_pw.focus();
-			
-		}else if (form.a_m_name.value === ''){
-			alert("INPUR ADMIN NAME");
-			form.a_m_name.focus();
-			
-		}else if (form.a_m_gender.value === ''){
-			alert("INPUR ADMIN GENDER");
-			form.a_m_gender.focus();
-			
-		}else if (form.a_m_part.value === ''){
-			alert("INPUR ADMIN PART");
-			form.a_m_part.focus();
-			
-		}else if (form.a_m_position.value === ''){
-			alert("INPUR ADMIN POSITION");
-			form.a_m_position.focus();
-			
-		}else if (form.a_m_mail.value === ''){
-			alert("INPUR ADMIN MAIL");
-			form.a_m_mail.focus();
-			
-		}else if (form.a_m_phone.value === ''){
-			alert("INPUR ADMIN PHONE");
-			form.a_m_phone.focus();
-			
-		}else{
-			form.submit();
-		}												
-	}
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 
-</script>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<jsp:include page="../../include/title.jsp" />
+
+<link href="<c:url value='/resources/css/admin/register_book_result.css' />" rel="stylesheet" type="text/css">
+
+
+
+</head>
+<body>
+
+	<jsp:include page="../../include/header.jsp" />
+	
+	<jsp:include page="../include/nav.jsp" />
+	
+	<section>
+		<div id="section_wrap">
+			<div class="word">
+				<h3>REGISTER BOOK SUCCCESS</h3>
+			</div>			
+		</div>
+	</section>
+	
+	<jsp:include page="../../include/footer.jsp" />
+
+</body>
+</html>
