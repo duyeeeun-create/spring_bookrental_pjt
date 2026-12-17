@@ -23,7 +23,7 @@
 	<section>
 		<div id="section_wrap">
 			<div class="word">
-				<h3>book search result</h3>
+				<h3>BOOK SEARCH RESULT</h3>
 			</div>
 			
 			<div class="book_list">

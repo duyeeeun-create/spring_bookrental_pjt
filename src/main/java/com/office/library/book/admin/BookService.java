@@ -13,8 +13,13 @@ public class BookService {
 	final private String  CLASS_NAME = "[BookService]";
 	
 	final static public int BOOK_ISBN_ALREADY_EXIST = 0; // 이미있는
-	final static public int BOOK_REGISTER_SUCCESS = 1;
-	final static public int BOOK_REGISTER_FAIL = -1;
+	final static public int BOOK_REGISTER_SUCCESS = 1; //새 도서 등록 성공
+	final static public int BOOK_REGISTER_FAIL = -1; //새 도서 등록 실패
+	
+	
+	final static public int BOOK_MODIFY_SUCCESS = 1; 
+	final static public int BOOK_MODIFY_FAIL = 0;
+	
 	
 	final private BookDao bookDao;
 	
@@ -59,6 +64,19 @@ public class BookService {
 		System.out.println(CLASS_NAME.concat("bookDetail()"));
 		
 		return bookDao.selectBookByBNo(b_no);
+	}
+
+	public BookDto modifyBookForm(int b_no) {
+		System.out.println(CLASS_NAME.concat("modifyBookForm()"));
+		
+		return bookDao.selectBookByBNo(b_no);
+	}
+
+	public int modifyBookConfirm(BookDto bookDto) {
+		System.out.println(CLASS_NAME.concat("modifyBookConfirm()"));
+		
+		
+		return bookDao.updateBook(bookDto);
 	}
 
 }

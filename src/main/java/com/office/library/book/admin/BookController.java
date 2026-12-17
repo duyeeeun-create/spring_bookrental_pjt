@@ -2,6 +2,8 @@ package com.office.library.book.admin;
 
 import java.util.List;
 
+import javax.servlet.http.HttpSession;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -103,6 +105,78 @@ public class BookController {
 		
 	}
 	
+	//도서 수정 양식
+	@GetMapping("/modifyBookForm")
+	public String modifyBookForm(
+			@RequestParam int b_no,
+			Model model,
+			HttpSession session) {
+		System.out.println(CLASS_NAME.concat("modifyBookForm()"));
+		
+		String nextPage = "admin/book/modify_book_form"; 
+		
+		Object obj = session.getAttribute("signInedAdminMemberID");
+		if (obj == null) 
+			
+	    	return "redirect:/admin/member/loginForm";
+		
+		
+		
+		BookDto bookDto = bookService.modifyBookForm(b_no);
+		
+		model.addAttribute("bookDto",bookDto);
+		
+		return nextPage;
+		
+	}
 	
+	//도서 수정 확인
+	@PostMapping("/modifyBookConfirm")
+	public String modifyBookConfirm(
+			BookDto bookDto,
+			@RequestParam("file") MultipartFile file) {
+		System.out.println(CLASS_NAME.concat("modifyBookConfirm()"));
+		
+		String nextPage = "admin/book/modify_book_ok";
+		
+		//save file		
+		if (!file.getOriginalFilename().equals("")) {
+			String savedFileName = uploadFileService.upload(file);		
+			if(savedFileName != null) {
+				bookDto.setB_thumbnail(savedFileName);
+			}
+		}
+				
+				// to Service
+		int result = bookService.modifyBookConfirm(bookDto);
+				
+		if (result <= BookService.BOOK_MODIFY_FAIL) {
+			nextPage = "admin/book/modify_book_ng";
+		}
+						
+		
+		return nextPage;
+		
+	}
+	
+	//도서 삭제 확인
+	@GetMapping("/deleteBookConfirm")
+	public String deleteBookConfirm(HttpSession session, @RequestParam int b_no) {
+		System.out.println(CLASS_NAME.concat("deleteBookConfirm()"));
+		
+		System.out.println("b_no :" + b_no);
+		
+		String nextPage = "admin/book/delete_book_ok";
+		
+		Object obj = session.getAttribute("signInedAdminMemberID");
+		if (obj == null) {
+			
+	    	return "redirect:/admin/member/loginForm";
+		
+		
+	}
+		return nextPage;
+		
+	}
 	
 }
