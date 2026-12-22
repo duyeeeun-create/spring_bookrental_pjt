@@ -27,7 +27,7 @@
 				<a href="<c:url value='/user/member/loginForm'/>">login</a>
 			</div>
 				
-			</div>
+		</div>
 		
 	</section>
 	<jsp:include page="../../include/footer.jsp" />

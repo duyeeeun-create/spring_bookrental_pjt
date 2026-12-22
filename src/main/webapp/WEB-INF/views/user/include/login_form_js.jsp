@@ -4,7 +4,7 @@
 	const loginForm = () => {
 		    console.log('loginForm()');
 		    
-		    let form = document.create_account_form;
+		    let form = document.login_form;
 		    if (form.u_m_id.value === '') {
 		       alert('INPUT USER ID!!');
 		       form.u_m_id.focus();

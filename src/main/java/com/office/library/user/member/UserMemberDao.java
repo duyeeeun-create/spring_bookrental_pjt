@@ -40,7 +40,7 @@ public class UserMemberDao {
 			  		+ "u_m_name, "
 			  		+ "u_m_gender, "
 			  		+ "u_m_mail, "
-			  		+ "u_m_phone) values(?, ?, ?, ?, ?, ?,)";
+			  		+ "u_m_phone) values(?, ?, ?, ?, ?, ?)";
 		  
 		  int result = -1;
 		  
