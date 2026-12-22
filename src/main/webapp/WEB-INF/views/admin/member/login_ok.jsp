@@ -27,7 +27,7 @@
 			</div>
 						
 				<div class="others">
-					<a href="<c:url value='/admin/member/loginoutConfirm' />">logout</a>
+					<a href="<c:url value='/admin/member/logoutConfirm' />">logout</a>
 					<a href="<c:url value='/admin/member/modifyAccountForm' />">modify account</a>
 				</div>
 		</div>
