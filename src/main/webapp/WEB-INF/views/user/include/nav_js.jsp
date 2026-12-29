@@ -2,6 +2,7 @@
     pageEncoding="UTF-8"%>
 
   <script>
+  
   	function searchBookForm() {
   		console.log('searchBookForm()');
   		
@@ -10,7 +11,8 @@
   		if (form.b_name.value === '') {
   			alert('Enter the name of book you are looking for.');
   			form.b_name.focus();
-  		}else {
+  			
+  		} else {
   			form.submit();
   		}
   	}

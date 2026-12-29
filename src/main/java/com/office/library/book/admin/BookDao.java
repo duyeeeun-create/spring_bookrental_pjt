@@ -10,7 +10,8 @@ import org.springframework.stereotype.Repository;
 
 import com.office.library.book.BookDto;
 
-@Repository
+//@Repository("admin.BookDao")
+@Repository()
 public class BookDao {
 	
 	final private String  CLASS_NAME = "[BookDao]";
