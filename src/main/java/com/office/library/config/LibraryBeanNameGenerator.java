@@ -9,6 +9,7 @@ public class LibraryBeanNameGenerator implements BeanNameGenerator {
 	@Override
 	public String generateBeanName(BeanDefinition definition, BeanDefinitionRegistry registry) {
 	
+		System.out.println("[LibraryBeanNameGenerator] " + definition.getBeanClassName());
 		
 		return definition.getBeanClassName();
 	}
