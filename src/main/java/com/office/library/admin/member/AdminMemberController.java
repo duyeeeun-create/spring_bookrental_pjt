@@ -94,7 +94,8 @@ public class AdminMemberController {
 		
 		String nextPage = "redirect:/admin"; //리다이렉트
 		
-		session.invalidate();
+		// session.invalidate();
+		session.removeAttribute("signInedAdminMemberID");
 		
 		return nextPage;
 	}

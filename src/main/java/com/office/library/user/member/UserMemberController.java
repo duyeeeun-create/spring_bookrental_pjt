@@ -88,6 +88,20 @@ public class UserMemberController {
 	  //계정수정 확인
 	  
 	  //회원 로그아웃 확인
+	  @GetMapping("/logoutConfirm")
+	  public String logoutConfirm(HttpSession session) {
+		  System.out.println(CLASS_NAME.concat("logoutConfirm()"));
+		  
+		  String nextPage = "redirect:/";
+		  
+		  //session.invalidate();	  
+		  //invalidate();무효화 session은 하나라서 user 및 admin 동시에 
+		  //로그인 후 한 쪽을 로그아웃시 둘 다 로그아웃됨
+		  session.removeAttribute("signInedUserMemberID");
+		  
+		  return nextPage;
+	  }
+	  
 	  
 	  //비밀번호 찾기 양식
 	  
